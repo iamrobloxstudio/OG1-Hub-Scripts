@@ -16,10 +16,10 @@ end
 -- Configuration
 local RANGE: number           = 50
 local RANGE_SQ: number        = RANGE * RANGE
-local TOUCH_BURST: number     = 6      -- touch pairs per target part per pulse
-local REMOTE_BURST: number    = 4      -- remote fires per remote per pulse
-local TARGET_REFRESH: number  = 1 / 60 -- 60 Hz target scan
-local ACTIVE_INTERVAL: number = 1 / 120 -- 120 Hz attack while target exists
+local TOUCH_BURST: number     = 3      -- touch pairs per target part per pulse
+local REMOTE_BURST: number    = 2      -- remote fires per remote per pulse
+local TARGET_REFRESH: number  = 1 / 30 -- 60 Hz target scan
+local ACTIVE_INTERVAL: number = 1 / 30 -- 120 Hz attack while target exists
 local IDLE_INTERVAL: number   = 1 / 30
 local Active: boolean         = true
 
