@@ -96,7 +96,7 @@ end))
 -- Toggle keybind
 table.insert(Connections, UserInputService.InputBegan:Connect(function(input, gpe)
 	if gpe then return end
-	if input.KeyCode == Enum.KeyCode.K then
+	if input.KeyCode == Enum.KeyCode.L then
 		print("Active")
 		Active = not Active
 	end
